@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>I&F GmbH</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 22px;
+            color: #f5f5f5;
+        }
+
+        h1, h2, h3, p {
+            text-shadow: 0 0 10px rgba(0,0,0,0.8);
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero, .contact-form-section, .contacts-section {
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            color: #fff;
+        }
+
+        .dark-overlay {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.75); /* затемнение усилено */
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 30px;
+            background: #ffffff;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.6);
+        }
+
+        .two-columns {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+            color: #000;
+        }
+
+        .two-columns img {
+            max-width: 500px;
+            border-radius: 12px;
+        }
+
+        .services-grid, .advantages-grid, .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            color: #000;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            border: none;
+            font-size: 20px;
+        }
+
+        .contacts-section {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 1. Главный экран -->
+<section class="hero" id="home" style="height:100vh; background-image:url('https://images.unsplash.com/photo-1643913592428-13f56027d4d7?q=80&w=1170&auto=format&fit=crop');">
+    <div class="dark-overlay"></div>
+    <div class="content">
+        <h1>I&F GmbH</h1>
+        <h2>Ihr Partner für Business Support, strategisches Marketing und Immobilienberatung.  
+            Wir begleiten Unternehmen bei der Optimierung ihrer Prozesse, stärken Marktpräsenz und unterstützen Investoren durch präzise Analysen.</h2>
+        <a href="#contacts" class="button">KONTAKTE</a>
+    </div>
+</section>
+
+<!-- 2. Про нас -->
+<section id="about" style="color:#000;">
+    <h2>Wer Wir Sind</h2>
+    <div class="two-columns">
+        <div>
+            <p>
+                Die I&F GmbH unterstützt Unternehmen dabei, effizienter zu arbeiten, klare Strategien zu entwickeln und nachhaltiges Wachstum zu sichern.  
+                Wir analysieren Herausforderungen präzise, entwickeln individuelle Konzepte und begleiten unsere Kunden von der Idee bis zur Umsetzung.  
+                Unser Ansatz vereint Business-Prozesse, modernes Marketing und fundiertes Immobilienverständnis zu einem starken ganzheitlichen Beratungsmodell.  
+                Transparenz, Zuverlässigkeit und langfristige Partnerschaften stehen bei uns im Mittelpunkt.  
+                Jedes Projekt betrachten wir als gemeinsame Mission – mit Fokus auf messbare Ergebnisse und echten Mehrwert.
+            </p>
+        </div>
+        <img src="https://plus.unsplash.com/premium_photo-1723514413621-bd97ed682ec4?w=600&auto=format&fit=crop&q=60" alt="Über uns">
+    </div>
+</section>
+
+<!-- 3. Сервисы -->
+<section id="services" style="color:#000;">
+    <h2>Unsere Leistungen</h2>
+    <div class="services-grid">
+
+        <div>
+            <h3>Business Support Services</h3>
+            <p>
+                Wir optimieren interne Abläufe, schaffen klare Strukturen und entlasten Ihr Unternehmen bei komplexen administrativen Prozessen.  
+                Unser Fokus liegt darauf, Effizienz und Stabilität zu stärken, damit Sie sich auf Ihr Kerngeschäft konzentrieren können.  
+                Wir liefern Lösungen, die Ihrem Team spürbaren Mehrwert bringen.
+            </p>
+        </div>
+
+        <div>
+            <h3>Marketing & Markenentwicklung</h3>
+            <p>
+                Wir entwickeln Strategien, die Ihre Marke stärken und Ihr Unternehmen sichtbar machen.  
+                Mit datenbasierten Analysen, kreativen Konzepten und moderner Kommunikation erzielen wir nachhaltige Wirkung.  
+                Unsere Marketinglösungen sind individuell und zielgerichtet.
+            </p>
+        </div>
+
+        <div>
+            <h3>Immobilienberatung</h3>
+            <p>
+                Wir beraten Investoren und Unternehmen bei Immobilienentscheidungen – transparent, analytisch und marktorientiert.  
+                Von Standortanalysen bis Projektentwicklung bieten wir fundierte Expertise.  
+                Jede Empfehlung basiert auf Fakten, Trends und Marktverständnis.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 4. Преимущества -->
+<section id="advantages" style="color:#000;">
+    <h2>Warum Mit Uns?</h2>
+    <div class="advantages-grid">
+
+        <div>
+            <h3>Individuelle Strategien</h3>
+            <p>Keine Standardlösungen – jede Strategie entsteht aus sorgfältiger Analyse Ihrer Ziele und Situation.</p>
+        </div>
+
+        <div>
+            <h3>Ganzheitliches Know-how</h3>
+            <p>Wir kombinieren Wissen aus Business, Marketing und Immobilien zu einem einzigartigen Beratungsansatz.</p>
+        </div>
+
+        <div>
+            <h3>Nachhaltige Ergebnisse</h3>
+            <p>Wir begleiten Projekte langfristig und stellen sicher, dass die Maßnahmen echte Wirkung zeigen.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 5. Наш процесс -->
+<section id="process" style="color:#000;">
+    <h2>So Arbeiten Wir</h2>
+    <div class="process-grid">
+
+        <div>
+            <h3>1. Analyse & Beratung</h3>
+            <p>Wir beginnen mit einer präzisen Analyse Ihrer Ziele, Herausforderungen und Marktumgebung.</p>
+        </div>
+
+        <div>
+            <h3>2. Strategie & Konzept</h3>
+            <p>Basierend darauf entwickeln wir konkrete Maßnahmen und maßgeschneiderte Strategien.</p>
+        </div>
+
+        <div>
+            <h3>3. Umsetzung & Begleitung</h3>
+            <p>Wir begleiten Sie bei der Umsetzung und stellen sicher, dass Ergebnisse messbar und nachhaltig sind.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 6. Контактная форма -->
+<section class="contact-form-section" id="contact-form" style="background-image:url('https://images.unsplash.com/photo-1643913592428-13f56027d4d7?q=80&w=1170&auto=format&fit=crop');">
+    <div class="dark-overlay"></div>
+    <div class="content">
+        <h2>Kontaktieren Sie Uns</h2>
+        <p>Wir freuen uns auf Ihre Anfrage – egal ob erste Idee oder konkretes Projekt.</p>
+        <p>Schreiben Sie uns, und wir melden uns schnellstmöglich bei Ihnen.</p>
+
+        <form>
+            <input type="text" placeholder="Ihr Name" required>
+            <input type="email" placeholder="Ihre E-Mail" required>
+            <textarea rows="6" placeholder="Ihre Nachricht"></textarea>
+            <button class="button" type="submit">Absenden</button>
+        </form>
+    </div>
+</section>
+
+<!-- 7. Контакты -->
+<section class="contacts-section" id="contacts" style="height:100vh; background-image:url('https://images.unsplash.com/photo-1643913592428-13f56027d4d7?q=80&w=1170&auto=format&fit=crop');">
+    <div class="dark-overlay"></div>
+    <div class="content">
+        <h2>Kontakt</h2>
+        <p>Sie können uns jederzeit per E-Mail erreichen.  
+           Wir beantworten Ihre Anfrage schnell und zuverlässig.</p>
+        <p>Gemeinsam entwickeln wir Lösungen, die Ihr Unternehmen weiterbringen.</p>
+        
+        <h3>E-Mail: <a style="color:#fff;" href="mailto:team@if-gmbh.org">team@if-gmbh.org</a></h3>
+        <h3>Adresse: Kirchhofsweg 9, 25421 Pinneberg</h3>
+    </div>
+</section>
+
+</body>
+</html>
